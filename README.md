@@ -7,3 +7,5 @@ An open-source HTML5/Flash/Windows/DOS game supporting old browsers/operating sy
 - Any Flash (6+)-enabled browser (at index.swf) [can literally work on Windows NT 3.51, thanks to the Flash 10 port)
 - DOS (6.22+?)
 - Windows 3.x+
+- Java (1.2x+, may also support 1.0.2x+, jarfile is in Build)
+- Silverlight (3.x+ tested, could work on 1.x possibly)
