@@ -14,3 +14,4 @@ An open-source HTML5/Flash/Windows/DOS game supporting old browsers/operating sy
 - PSVita
 - Nintendo Switch
 - Wii
+- Unity (2.5, newer versions not tested)
