@@ -15,3 +15,4 @@ An open-source HTML5/Flash/Windows/DOS game supporting old browsers/operating sy
 - Nintendo Switch
 - Wii
 - Unity (2.5, newer versions not tested)
+- NOTE that controls for the console platforms may not work, if they don't, oh well, the fact that it loads at all is crazy (maybe if I get to native ports, I can create a better implementation)
