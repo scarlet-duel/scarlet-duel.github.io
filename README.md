@@ -18,3 +18,4 @@ An open-source HTML5/Flash/Windows/DOS game supporting old browsers/operating sy
 - NOTE that controls for the console platforms may not work, if they don't, oh well, the fact that it loads at all is crazy (maybe if I get to native ports, I can create a better implementation)
 - Construct 2 r60+ (older versions haven't been tested)
 - Construct 3 r94+ (r94 works and r515 works), but shouldload inolder versions
+- Roblox (latest, older versions could work but probably not)
